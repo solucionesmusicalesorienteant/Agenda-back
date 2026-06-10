@@ -51,7 +51,7 @@ export default {
             // Ordenar por fecha descendente (más recientes primero)
             sorts: [
               {
-                property: "Tipo", // ⚠️ CAMBIA ESTO al nombre de tu columna de fecha
+                property: "Fecha", // ⚠️ CAMBIA ESTO al nombre de tu columna de fecha
                 direction: "descending"
               }
             ]
