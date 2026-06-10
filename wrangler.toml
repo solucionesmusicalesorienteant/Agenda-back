@@ -1,0 +1,8 @@
+name = "soluciones-musicales-api" # El nombre de tu worker
+main = "src/index.js"    # La ruta a tu archivo de código (ajusta si está en la raíz)
+compatibility_date = "2026-01-01" # Fecha de compatibilidad
+
+# Aquí puedes poner variables NO sensibles (como el ID de la BD)
+# Si prefieres, también puedes dejarlo vacío y usar solo wrangler secret put para todo.
+[vars]
+DATABASE_ID = "6f92492a8025414cacbdbbb33690364c" 
